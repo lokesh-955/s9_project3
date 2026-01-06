@@ -1,0 +1,25 @@
+body{
+    background-color: aqua;
+}
+
+.head{
+    
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    
+    color:white;
+}
+.main{
+    display:flex;
+    gap:50px;
+    padding: 30px;
+    color:white;
+    border-radius: 10px;
+    border:2px solid grey;
+    background-color: gray;
+    margin-left: 450px;
+    margin-top: 100px;
+    width: 600px;
+}
